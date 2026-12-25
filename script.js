@@ -3,7 +3,7 @@ const bubbleCounter = document.querySelector("#bubble-counter");
 const resetButton = document.querySelector("#reset-button");
 
 const totalBubbles = 100;
-const popSound = new Audio("bubble/bubble-pop.wav");
+const popSound = new Audio("./bubble-pop.wav");
 
 let poppedCount = 0;
 
