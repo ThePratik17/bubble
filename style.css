@@ -6,8 +6,7 @@ body {
     margin: 0;
     min-height: 100vh;
     padding: 30px 16px;
-    background-color: #eef6fa;
-    color: #263746;
+    background-color: #FFF8E7;
     font-family: Arial, sans-serif;
 }
 
@@ -86,7 +85,9 @@ h1 {
     padding: 24px;
     border: 2px dashed #bad4e2;
     border-radius: 14px;
-    background-color: #f5fafc;
+    background-color: #FAFAD2;
+
+    touch-action: none;
 }
 
 .bubble {
@@ -108,7 +109,7 @@ h1 {
 }
 
 .bubble:active {
-    transform: scale(0.92);
+    transform: scale(1.2);
 }
 
 .bubble-shine {
@@ -133,6 +134,20 @@ h1 {
     border-color: #d69aa2;
     background-color: #f1cbd0;
     transform: scale(0.82);
+}
+
+
+/* Special unpopped balloons */
+.bubble.balloon {
+    background-color: #B5121B;
+    border-color: #7E0B12;
+}
+
+/* Enlarge while being pressed */
+.bubble.balloon:active {
+    transform: scale(4);
+    position: relative;
+    z-index: 2;
 }
 
 .bubble.popped .bubble-shine {
